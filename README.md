@@ -2,9 +2,9 @@
 
 *Créé et développé par **Lenny Alidor**. © 2026 Lenny Alidor — tous droits réservés ([licence](LICENCE.txt)).*
 
-**Épure donne à Windows 11 une interface plus simple, plus pratique et plus utile au quotidien** : un Dock, une barre des menus en haut de l'écran, une île, la grille **Applications** et **Fichiers**, un explorateur de fichiers propre à Épure.
+**Épure donne à Windows 11 une interface plus simple, plus pratique et plus utile au quotidien** : un Dock, une barre des menus en haut de l'écran, une île, la grille **Applications**, **Fichiers**, un explorateur de fichiers propre à Épure, et ton **téléphone** relié au PC.
 
-- Aucun droit administrateur, ni pour l'installer ni pour l'utiliser.
+- Aucun droit administrateur, ni pour l'installer ni pour l'utiliser. Seule exception : la première fois que tu relies un téléphone, le pare-feu de Windows demande un accord d'administrateur, une seule fois.
 - Rien d'autre à installer : tout est inclus. Seule la lecture des images WebP, HEIC et AVIF demande des extensions gratuites de Microsoft, que l'installateur propose d'ajouter.
 - Windows reste intact : on le retrouve tel quel en arrêtant ou en désinstallant Épure.
 
@@ -46,17 +46,29 @@
   - les fenêtres ancrées ensemble restent groupées ;
   - bureaux virtuels.
 - **Sélecteur d'applis** (Alt + Tab) : les applis ouvertes dans plusieurs fenêtres montrent la liste de leurs fenêtres.
+- **Coins de l'écran** : pousse la souris dans un coin pour ouvrir la Vue d'ensemble, Applications, le bureau, Fichiers… L'action de chaque coin se choisit dans le Gestionnaire de tâches.
 
 ### Fichiers, l'explorateur d'Épure
 - Remplace l'Explorateur de Windows partout : dossiers, Corbeille, Windows + E, Windows + R.
 - Vues icônes, liste et colonnes, aperçu rapide avec Espace, mode clair ou sombre.
+- **Photos et vidéos** : zoom, rotation et suppression des photos ; lecteur vidéo avec barre de temps, volume, vitesse et plein écran, dans l'aperçu comme dans sa propre fenêtre.
 - Barre latérale : Accueil, Récents, Applications, Nettoyage, Corbeille, épinglés, cloud, collections, disques, Linux (WSL).
 - **Images** : convertir (PNG, JPG, BMP, TIFF, GIF ; WebP et HEIC en lecture) et **retirer le fond**.
 - **Nettoyage** : installeurs déjà utilisés, doublons, très gros fichiers, vieux téléchargements, fichiers temporaires. Tout part à la Corbeille.
 - **« Choisir dans Fichiers »** sous les fenêtres Enregistrer et Ouvrir des autres applis.
 
+### Téléphone
+- Relie ton téléphone au PC sur le même Wi-Fi, avec l'appli gratuite **KDE Connect** (Play Store sur Android, App Store sur iPhone). Menu du logo › **Téléphone…**, puis **Associer**.
+- Une appli **Téléphone** : ton téléphone dessiné avec l'heure, la batterie, le réseau et ses dernières notifications, et les onglets Notifications, Presse-papiers, Messages, Fichiers et Appareils.
+- **Notifications du téléphone** sur le PC, dans l'Île (Android) : les lire, les effacer, y répondre pour les messageries qui le permettent.
+- **Presse-papiers commun** : un texte copié d'un côté se colle de l'autre.
+- **Fichiers dans les deux sens** : glisse un fichier sur le téléphone dessiné pour l'envoyer ; depuis le téléphone, « Partager » › KDE Connect.
+- **Batterie** du téléphone dans l'Île, alerte quand elle est faible, **Faire sonner** pour le retrouver.
+- Le téléphone s'affiche aussi à côté du menu Démarrer d'Épure (touche Windows).
+- Tout reste sur ton réseau, chiffré. Désactivé, le téléphone ne coûte rien à Épure.
+
 ### Outils
-- **Gestionnaire de tâches** (Ctrl + Maj + Échap) : remplace celui de Windows. Processus avec processeur, mémoire, disque et GPU, fin de tâche, mode efficacité, priorité ; courbes de performances ; applis au démarrage ; services.
+- **Gestionnaire de tâches** (Ctrl + Maj + Échap) : remplace celui de Windows. Processus avec processeur, mémoire, disque et GPU, fin de tâche, mode efficacité, priorité ; courbes de performances ; applis au démarrage ; services ; page **Vitesse** (mémoire, applis préparées au survol, menus instantanés, applis en arrière-plan calmées) ; coins de l'écran ; réglages.
 - **Exécuter** (Windows + R), **presse-papiers** avec historique (Windows + V).
 - **Projeter** (Windows + P), **recopie de l'écran** sans fil (Windows + K).
 - **Assistant** (Windows + Espace), **audio partagé** sur plusieurs sorties.
