@@ -39,7 +39,7 @@
   - téléchargements, minuteur, bloc-notes, volume et luminosité ;
   - **notifications** des applis (messages, mails, rappels…) à la place des bannières de Windows, avec les dernières reçues au survol ;
   - annonces (Wi-Fi, Bluetooth, batterie, mode Avion…).
-- **Applications** : toutes les applis en grille, recherche, dossiers par glisser-déposer.
+- **Applications** : toutes les applis en grille, recherche, dossiers par glisser-déposer. Clic droit › **Trier les applications** : par ordre alphabétique, ou par catégorie avec des dossiers créés tout seuls (annulable).
 - **Centre de contrôle** : Wi-Fi, Bluetooth, Ne pas déranger, mode sombre, mode Avion, mode d'alimentation, éclairage nocturne, volume, luminosité…
 - **Vue d'ensemble** (Windows + Tab) :
   - toutes les fenêtres, avec leur nom toujours lisible ;
@@ -52,7 +52,8 @@
 - Remplace l'Explorateur de Windows partout : dossiers, Corbeille, Windows + E, Windows + R.
 - Vues icônes, liste et colonnes, aperçu rapide avec Espace, mode clair ou sombre.
 - **Photos et vidéos** : zoom, rotation et suppression des photos ; lecteur vidéo avec barre de temps, volume, vitesse et plein écran, dans l'aperçu comme dans sa propre fenêtre.
-- Barre latérale : Accueil, Récents, Applications, Nettoyage, Corbeille, épinglés, cloud, collections, disques, Linux (WSL).
+- Barre latérale : Accueil, Récents, Applications, Nettoyage, Corbeille, épinglés, Emplacements (tes dossiers, Vidéos, Musique, Code, Archives), cloud, disques, Linux (WSL).
+- **Ctrl + Z** annule les dernières opérations faites dans Fichiers (corbeille, déplacement, copie, renommage, nouveau dossier).
 - **Images** : convertir (PNG, JPG, BMP, TIFF, GIF ; WebP et HEIC en lecture) et **retirer le fond**.
 - **Nettoyage** : installeurs déjà utilisés, doublons, très gros fichiers, vieux téléchargements, fichiers temporaires. Tout part à la Corbeille.
 - **« Choisir dans Fichiers »** sous les fenêtres Enregistrer et Ouvrir des autres applis.
@@ -71,7 +72,18 @@
 - **Gestionnaire de tâches** (Ctrl + Maj + Échap) : remplace celui de Windows. Processus avec processeur, mémoire, disque et GPU, fin de tâche, mode efficacité, priorité ; courbes de performances ; applis au démarrage ; services ; page **Vitesse** (mémoire, applis préparées au survol, menus instantanés, applis en arrière-plan calmées) ; coins de l'écran ; réglages.
 - **Exécuter** (Windows + R), **presse-papiers** avec historique (Windows + V).
 - **Projeter** (Windows + P), **recopie de l'écran** sans fil (Windows + K).
-- **Assistant** (Windows + Espace), **audio partagé** sur plusieurs sorties.
+- **Assistant** (Windows + Espace) :
+  - réponses, recherche web, lecture de l'écran et du document ouvert, actions sur le PC (son, Wi-Fi, Ne pas déranger…), écriture dans Word, Excel ou VS Code, micro ;
+  - **ouvre tes applis, fichiers et dossiers** : « ouvre Discord », « lance Spotify et WhatsApp », « ouvre les applis du dossier Jeux », groupes à toi (« crée le groupe Travail avec Word et Teams », « ouvre le groupe Travail »), « ouvre le fichier rapport », « ouvre mes téléchargements » ; « ferme toutes les applis » (avec confirmation, l'appli que tu utilises reste ouverte) ; et « cherche les mises à jour d'Épure », « relance Épure », « quitte Épure » ;
+  - **pilote tes applis ouvertes** : « va sur Word », « masque Discord », « agrandis Chrome », « mets Word à gauche et Edge à droite », « mets Chrome sur l'autre écran », « quelles applis sont ouvertes ? », « relance Spotify », « force Discord à quitter », « épingle Spotify au Dock » ;
+  - **lance ta musique** : « mets de la musique », « joue … », « … sur Apple Music » : l'appli s'ouvre réduite, sans passer devant ce que tu fais, cherche le titre et le lance ; ce qui joue s'affiche dans l'Île ;
+  - **animé, sans rien coûter au repos** : ouverture et fermeture en douceur, lueur pendant qu'il réfléchit, réponse qui se dévoile, boutons en cascade, coche quand une action a marché, micro vivant, carte de la musique qui joue ;
+  - **fichiers joints** : trombone, glisser-déposer ou Ctrl + V (PDF, Word, PowerPoint, texte, code, images) ;
+  - quand ta demande est floue, il te pose une question avec des réponses à cliquer ;
+  - quand ta question porte sur l'écran, il se pousse sur le côté pour te laisser voir ;
+  - sous chaque réponse : « Plus court », « Plus de détails », « Un exemple », « Plus simple » et des questions de suite ; sélectionne un passage pour le faire expliquer, simplifier, traduire ou le citer ; clique sur un mot souligné pour son explication.
+- **Dictée** (Windows + Alt + Espace, ou « dicte quand je ferme » à l'assistant) : parle, le texte s'écrit en haut de l'écran sans quitter ton appli ; ensuite écris-le dans l'appli, envoie-le à l'assistant, copie-le ou enregistre-le en note.
+- **Audio partagé** sur plusieurs sorties.
 
 ---
 
@@ -103,6 +115,7 @@ Tu peux ensuite supprimer les deux fichiers : l'installateur reste sur ton PC, s
 | `Windows + Tab` | Vue d'ensemble |
 | `Windows + A` | Centre de contrôle |
 | `Windows + Espace` | Assistant |
+| `Windows + Alt + Espace` | **Dictée** sans ouvrir l'assistant ; un 2e appui l'arrête |
 | `Windows + V` | Presse-papiers (historique, recherche, épingles) |
 | `Windows + P` | Projeter |
 | `Windows + K` | Recopie de l'écran sans fil |
