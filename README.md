@@ -37,10 +37,11 @@
 - **Île** en haut, au centre :
   - musique et vidéos en cours (clic sur la pochette pour revenir à l'appli qui joue) ;
   - téléchargements, minuteur, bloc-notes, volume et luminosité ;
-  - **notifications** des applis (messages, mails, rappels…) à la place des bannières de Windows, avec les dernières reçues au survol ;
+  - **notifications** des applis (messages, mails, rappels…) à la place des bannières de Windows, avec les dernières reçues au survol ; pendant un jeu, une petite île par-dessus montre seulement les messages (ou tout, ou rien : clic droit sur « Activées ») ;
   - annonces (Wi-Fi, Bluetooth, batterie, mode Avion…).
+- **Menu Démarrer** (touche Windows) : recherche, **favoris épinglés** (clic droit sur une appli › Épingler au menu Démarrer), documents récents, réglages rapides.
 - **Applications** : toutes les applis en grille, recherche, dossiers par glisser-déposer. Clic droit › **Trier les applications** : par ordre alphabétique, ou par catégorie avec des dossiers créés tout seuls (annulable).
-- **Centre de contrôle** : Wi-Fi, Bluetooth, Ne pas déranger, mode sombre, mode Avion, mode d'alimentation, éclairage nocturne, volume, luminosité…
+- **Centre de contrôle** : Wi-Fi, Bluetooth, Ne pas déranger, mode sombre, mode Avion, mode d'alimentation, éclairage nocturne (clic droit ou molette sur la tuile pour choisir son intensité ; il reste actif pendant les jeux), volume, luminosité…
 - **Vue d'ensemble** (Windows + Tab) :
   - toutes les fenêtres, avec leur nom toujours lisible ;
   - les fenêtres ancrées ensemble restent groupées ;
