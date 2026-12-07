@@ -28,7 +28,8 @@
 ## 1. Ce que fait Épure
 
 ### Le bureau
-- **Dock** en bas de l'écran : loupe au survol, applis épinglées et ouvertes, applis en arrière-plan, Téléchargements et Corbeille, masquage automatique.
+- **Dock** en bas de l'écran : loupe au survol, applis épinglées et ouvertes, **4 dernières applis utilisées gardées jusqu'au redémarrage du PC**, applis en arrière-plan, Téléchargements et Corbeille, masquage automatique.
+- **Fichiers avec un ruban d'actions** : les opérations courantes (nouveau dossier, copier, coller, renommer, extraire, corbeille…) en un clic.
 - **Barre des menus** en haut, une par écran :
   - menus de l'appli au premier plan ;
   - **son** avec le choix de la sortie audio en un clic ;
@@ -45,7 +46,7 @@
 - **Vue d'ensemble** (Windows + Tab) :
   - toutes les fenêtres, avec leur nom toujours lisible ;
   - les fenêtres ancrées ensemble restent groupées ;
-  - bureaux virtuels.
+  - bureaux virtuels, avec un **aperçu des fenêtres** de chacun : **glisse une fenêtre sur un autre bureau** pour l'y envoyer, ou sur « + » pour en créer un nouveau avec elle.
 - **Sélecteur d'applis** (Alt + Tab) : les applis ouvertes dans plusieurs fenêtres montrent la liste de leurs fenêtres.
 - **Coins de l'écran** : pousse la souris dans un coin pour ouvrir la Vue d'ensemble, Applications, le bureau, Fichiers… L'action de chaque coin se choisit dans le Gestionnaire de tâches.
 
